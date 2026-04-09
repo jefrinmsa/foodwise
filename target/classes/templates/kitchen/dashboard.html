@@ -1,0 +1,49 @@
+<html xmlns:th="http://www.thymeleaf.org" 
+      th:replace="~{layout/base :: layout(~{::main_content})}">
+<body>
+    <div th:fragment="main_content">
+        <h2><i class="fa-solid fa-utensils me-3"></i>Kitchen Dashboard</h2>
+        
+        <div class="row mt-4">
+            <div class="col-md-7 mb-4">
+                <div class="glass-card h-100 border-0">
+                    <div class="d-flex justify-content-between align-items-center mb-4">
+                        <h4 class="mb-0 fw-bold text-dark"><i class="fa-solid fa-robot text-primary me-2"></i>Today's Prediction</h4>
+                        <span class="badge bg-primary rounded-pill px-3 py-2">Breakfast Slot</span>
+                    </div>
+                    
+                    <div class="text-center py-4" th:if="${breakfastPrediction != null}">
+                        <h1 class="display-1 fw-bold text-primary mb-0" th:text="${breakfastPrediction.getPredictedCount()}">150</h1>
+                        <p class="lead text-muted fw-bold">AI Predicted Meals</p>
+                        
+                        <hr class="my-4" style="opacity: 0.1;">
+                        
+                        <h2 class="display-5 text-success fw-bold mb-0" th:text="${breakfastPrediction.getBufferCount()}">165</h2>
+                        <h5 class="text-dark fw-bold">Required Cooking Quantity</h5>
+                        <p class="text-muted small mt-2"><i class="fa-solid fa-shield-halved me-1"></i>Includes 10% safety buffer for shortages</p>
+                    </div>
+
+                    <div class="text-center py-5" th:if="${breakfastPrediction == null}">
+                        <i class="fa-solid fa-spinner fa-spin fa-3x text-muted mb-3"></i>
+                        <h5 class="text-muted">Awaiting Prediction Data...</h5>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="col-md-5 mb-4">
+                <div class="glass-card h-100 border-0 d-flex flex-column justify-content-center">
+                    <h4 class="mb-4 fw-bold text-dark text-center">Quick Actions</h4>
+                    
+                    <a th:href="@{/kitchen/waste-log}" class="btn btn-danger btn-lg p-3 mb-3 fw-bold shadow-sm" style="border-radius: 15px;">
+                        <i class="fa-solid fa-scale-balanced me-2"></i>Log Post-Meal Waste
+                    </a>
+                    
+                    <button class="btn btn-outline-primary btn-lg p-3 fw-bold" style="border-radius: 15px; border-width: 2px;">
+                        <i class="fa-solid fa-check-double me-2"></i>Acknowledge Prep
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

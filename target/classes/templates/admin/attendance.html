@@ -1,0 +1,38 @@
+<html xmlns:th="http://www.thymeleaf.org" 
+      th:replace="~{layout/base :: layout(~{::main_content})}">
+<body>
+    <div th:fragment="main_content">
+        <h2><i class="fa-solid fa-users me-3"></i>Enter Daily Attendance</h2>
+        
+        <div class="row mt-4">
+            <div class="col-lg-8 mx-auto">
+                <div class="glass-card">
+                    <form th:action="@{/admin/attendance}" th:object="${attendance}" method="post">
+                        <div class="mb-4">
+                            <label class="form-label fw-bold text-dark">Meal Slot</label>
+                            <select class="form-select border-0 shadow-sm p-3" style="border-radius: 12px;" th:field="*{mealSlot}">
+                                <option value="BREAKFAST">Breakfast</option>
+                                <option value="LUNCH">Lunch</option>
+                                <option value="SNACKS">Evening Snacks</option>
+                                <option value="DINNER">Dinner</option>
+                            </select>
+                        </div>
+                        
+                        <div class="mb-4">
+                            <label class="form-label fw-bold text-dark">Confirmed Headcount</label>
+                            <input type="number" class="form-control border-0 shadow-sm p-3" style="border-radius: 12px;" 
+                                   placeholder="Enter total students expected" th:field="*{count}">
+                        </div>
+
+                        <div class="text-end">
+                            <button type="submit" class="btn btn-primary btn-lg px-5 fw-bold shadow-sm" style="border-radius: 15px;">
+                                <i class="fa-solid fa-cloud-upload me-2"></i>Save Attendance Log
+                            </button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

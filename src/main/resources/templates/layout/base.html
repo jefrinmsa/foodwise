@@ -1,0 +1,171 @@
+<html xmlns:th="http://www.thymeleaf.org" 
+      xmlns:sec="http://www.thymeleaf.org/extras/spring-security"
+      th:fragment="layout(content)">
+<head>
+    <meta charset="UTF-8">
+    <title>FoodWise - AI Hostel Food Waste System</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
+    <!-- FontAwesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <style>
+        :root {
+            --primary-gradient: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            --glass-bg: rgba(255, 255, 255, 0.85);
+            --glass-border: rgba(255, 255, 255, 0.4);
+            --glass-shadow: 0 8px 32px 0 rgba(31, 38, 135, 0.15);
+        }
+        
+        body {
+            font-family: 'Inter', sans-serif;
+            background: linear-gradient(45deg, #f3ec78, #af4261);
+            background-size: 400% 400%;
+            animation: gradientBG 15s ease infinite;
+            min-height: 100vh;
+            color: #2c3e50;
+        }
+
+        @keyframes gradientBG {
+            0% { background-position: 0% 50%; }
+            50% { background-position: 100% 50%; }
+            100% { background-position: 0% 50%; }
+        }
+
+        .navbar {
+            background: rgba(255, 255, 255, 0.2) !important;
+            backdrop-filter: blur(10px);
+            -webkit-backdrop-filter: blur(10px);
+            border-bottom: 1px solid var(--glass-border);
+            box-shadow: 0 4px 30px rgba(0, 0, 0, 0.1);
+        }
+        
+        .navbar-brand {
+            font-weight: 800;
+            letter-spacing: 1px;
+            color: #fff !important;
+            text-shadow: 1px 1px 2px rgba(0,0,0,0.2);
+        }
+        
+        .nav-link.text-white {
+            color: #fff !important;
+            font-weight: 600;
+        }
+
+        .sidebar {
+            min-height: calc(100vh - 60px);
+            background: rgba(255, 255, 255, 0.15);
+            backdrop-filter: blur(15px);
+            -webkit-backdrop-filter: blur(15px);
+            border-right: 1px solid var(--glass-border);
+            padding-top: 2rem;
+        }
+
+        .sidebar .nav-link {
+            color: #fff;
+            font-weight: 600;
+            padding: 12px 20px;
+            margin-bottom: 5px;
+            border-radius: 10px;
+            transition: all 0.3s ease;
+        }
+
+        .sidebar .nav-link:hover {
+            background: rgba(255, 255, 255, 0.3);
+            transform: translateX(5px);
+        }
+
+        .glass-card {
+            background: var(--glass-bg);
+            backdrop-filter: blur(16px);
+            -webkit-backdrop-filter: blur(16px);
+            border: 1px solid var(--glass-border);
+            box-shadow: var(--glass-shadow);
+            border-radius: 16px;
+            padding: 24px;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+
+        .glass-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 12px 40px 0 rgba(31, 38, 135, 0.25);
+        }
+        
+        main h2, main h1 {
+            color: #fff;
+            text-shadow: 1px 1px 3px rgba(0,0,0,0.2);
+            font-weight: 800;
+            margin-bottom: 2rem;
+        }
+    </style>
+</head>
+<body>
+    <nav class="navbar navbar-expand-lg">
+        <div class="container-fluid px-4">
+            <a class="navbar-brand" href="/">
+                <i class="fa-solid fa-leaf me-2"></i>FoodWise
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto" sec:authorize="isAuthenticated()">
+                    <li class="nav-item">
+                        <span class="nav-link text-white me-3">
+                            <i class="fa-regular fa-user me-1"></i>
+                            Welcome, <span sec:authentication="name" class="fw-bold">User</span>
+                        </span>
+                    </li>
+                    <li class="nav-item">
+                        <form th:action="@{/logout}" method="post">
+                            <button type="submit" class="btn btn-light btn-sm mt-1 fw-bold rounded-pill px-3 shadow-sm">Logout</button>
+                        </form>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <div class="container-fluid">
+        <div class="row">
+            <!-- Sidebar -->
+            <div class="col-md-3 col-lg-2 p-0 sidebar" sec:authorize="isAuthenticated()">
+                <div class="d-flex flex-column px-3">
+                    <ul class="nav nav-pills flex-column mb-auto">
+                        <li class="nav-item" sec:authorize="hasAnyRole('ADMIN', 'SUPER_ADMIN')">
+                            <a th:href="@{/admin/dashboard}" class="nav-link"><i class="fa-solid fa-gauge me-2"></i>Dashboard</a>
+                        </li>
+                        <li class="nav-item mb-2" sec:authorize="hasAnyRole('ADMIN', 'SUPER_ADMIN')">
+                            <a class="nav-link text-white d-flex align-items-center p-3 rounded-3" th:href="@{/admin/partners}">
+                                <i class="fa-solid fa-hand-holding-heart me-3"></i> Donation Partners
+                            </a>
+                        </li>
+                        <li class="nav-item" sec:authorize="hasAnyRole('ADMIN', 'SUPER_ADMIN')">
+                            <a th:href="@{/admin/attendance}" class="nav-link"><i class="fa-solid fa-users me-2"></i>Attendance</a>
+                        </li>
+                        <li class="nav-item" sec:authorize="hasAnyRole('ADMIN', 'SUPER_ADMIN')">
+                            <a th:href="@{/admin/calendar}" class="nav-link"><i class="fa-solid fa-calendar-days me-2"></i>Calendar</a>
+                        </li>
+                        <li class="nav-item" sec:authorize="hasAnyRole('KITCHEN', 'ADMIN', 'SUPER_ADMIN')">
+                            <a th:href="@{/kitchen/dashboard}" class="nav-link"><i class="fa-solid fa-utensils me-2"></i>Kitchen View</a>
+                        </li>
+                        <li class="nav-item" sec:authorize="hasAnyRole('KITCHEN', 'ADMIN', 'SUPER_ADMIN')">
+                            <a th:href="@{/kitchen/waste-log}" class="nav-link"><i class="fa-solid fa-trash-can me-2"></i>Waste Log</a>
+                        </li>
+                        <li class="nav-item" sec:authorize="hasAnyRole('SUPER_ADMIN', 'ADMIN')">
+                            <a th:href="@{/reports/analytics}" class="nav-link"><i class="fa-solid fa-chart-line me-2"></i>Reports</a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+            
+            <!-- Main Content -->
+            <div class="col-md-9 ms-sm-auto col-lg-10 px-md-5 py-5" th:insert="${content}">
+                <!-- Content injected here -->
+            </div>
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

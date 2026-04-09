@@ -1,0 +1,108 @@
+<html xmlns:th="http://www.thymeleaf.org" 
+      th:replace="~{layout/base :: layout(~{::main_content})}">
+<body>
+    <div th:fragment="main_content">
+        <h2 class="mb-4"><i class="fa-solid fa-chart-pie me-3"></i>Super Admin Overview</h2>
+        
+        <div class="row">
+            <!-- Glass cards for analytics -->
+            <div class="col-md-4 mb-4">
+                <div class="glass-card text-center">
+                    <div class="display-4 text-info fw-bold"><i class="fa-solid fa-users me-2"></i>185</div>
+                    <p class="text-muted mb-0 fw-bold">Est. Today's Headcount</p>
+                </div>
+            </div>
+            <div class="col-md-4 mb-4">
+                <div class="glass-card text-center">
+                    <div class="display-4 text-success fw-bold"><i class="fa-solid fa-check-circle me-2"></i>Yes</div>
+                    <p class="text-muted mb-0 fw-bold">AI Active & Predicting</p>
+                </div>
+            </div>
+            <div class="col-md-4 mb-4">
+                <div class="glass-card text-center">
+                    <div class="display-4 text-danger fw-bold"><i class="fa-solid fa-trash-arrow-up me-2"></i>12kg</div>
+                    <p class="text-muted mb-0 fw-bold">Yesterday's Total Waste</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="row mt-5">
+            <div class="col-12">
+                <div class="glass-card">
+                    <h4 class="mb-4"><i class="fa-solid fa-clock-rotate-left me-2"></i>Recent Surplus Food (Review for Donation)</h4>
+                    <div class="table-responsive">
+                        <table class="table table-hover align-middle">
+                            <thead class="text-secondary">
+                                <tr>
+                                    <th>Date</th>
+                                    <th>Meal Slot</th>
+                                    <th>Surplus (Kg)</th>
+                                    <th>Status</th>
+                                    <th>Action</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr th:each="log : ${recentLogs}">
+                                    <td th:text="${log.date}">2023-10-27</td>
+                                    <td th:text="${log.mealSlot}">Lunch</td>
+                                    <td th:text="${log.wastedKg}">12.5</td>
+                                    <td>
+                                        <span th:if="${log.donationStatus == 'PENDING'}" class="badge bg-warning text-dark">Pending Review</span>
+                                        <span th:if="${log.donationStatus == 'NOTIFIED'}" class="badge bg-success">NGOs Notified</span>
+                                        <span th:if="${log.donationStatus == 'NONE'}" class="badge bg-secondary">No Donation</span>
+                                    </td>
+                                    <td>
+                                        <form th:if="${log.donationStatus == 'PENDING'}" th:action="@{'/admin/notify-ngo/' + ${log.id}}" method="post" style="display:inline;">
+                                            <button type="submit" class="btn btn-sm btn-primary rounded-pill px-3">
+                                                <i class="fa-solid fa-bell me-1"></i> Notify NGOs
+                                            </button>
+                                        </form>
+                                        <button th:if="${log.donationStatus == 'NOTIFIED'}" class="btn btn-sm btn-outline-success rounded-pill px-3" disabled>
+                                            <i class="fa-solid fa-check me-1"></i> Sent
+                                        </button>
+                                    </td>
+                                </tr>
+                                <tr th:if="${#lists.isEmpty(recentLogs)}">
+                                    <td colspan="5" class="text-center py-4 text-secondary">No surplus food logged in the last 7 days.</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="row mt-4">
+            <div class="col-12">
+                <div class="glass-card">
+                    <h4 class="fw-bold mb-4 text-dark"><i class="fa-solid fa-clock-rotate-left me-2"></i>Recent System Activity</h4>
+                    <table class="table table-hover table-borderless align-middle">
+                        <thead class="table-light rounded">
+                            <tr>
+                                <th>Hostel</th>
+                                <th>Action</th>
+                                <th>Status</th>
+                                <th>Time</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>Main Hostel</td>
+                                <td>Generated Breakfast Prediction</td>
+                                <td><span class="badge bg-success">Success</span></td>
+                                <td class="text-muted">10 mins ago</td>
+                            </tr>
+                            <tr>
+                                <td>Main Hostel</td>
+                                <td>Admin Added Exam Holiday</td>
+                                <td><span class="badge bg-info">Updated</span></td>
+                                <td class="text-muted">2 hours ago</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

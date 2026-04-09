@@ -1,0 +1,49 @@
+<html xmlns:th="http://www.thymeleaf.org" 
+      th:replace="~{layout/base :: layout(~{::main_content})}">
+<body>
+    <div th:fragment="main_content">
+        <div class="d-flex justify-content-between align-items-center mb-4">
+            <h2><i class="fa-solid fa-hand-holding-heart me-3"></i>Donation Partners</h2>
+            <button class="btn btn-primary rounded-pill px-4 fw-bold shadow-sm">
+                <i class="fa-solid fa-plus me-2"></i>Add New Partner
+            </button>
+        </div>
+        
+        <div class="row">
+            <div class="col-12">
+                <div class="glass-card">
+                    <p class="text-secondary mb-4">The following organizations will be notified when you trigger a "Notify NGO" alert from your dashboard.</p>
+                    
+                    <div class="table-responsive">
+                        <table class="table align-middle">
+                            <thead class="text-secondary">
+                                <tr>
+                                    <th>Organization Name</th>
+                                    <th>Type</th>
+                                    <th>Contact Email</th>
+                                    <th>Phone</th>
+                                    <th>Location</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr th:each="partner : ${partners}">
+                                    <td class="fw-bold" th:text="${partner.name}">Helping Hands</td>
+                                    <td>
+                                        <span class="badge bg-info text-dark" th:text="${partner.type}">NGO</span>
+                                    </td>
+                                    <td th:text="${partner.email}">contact@ngo.org</td>
+                                    <td th:text="${partner.phone}">+91 9876543210</td>
+                                    <td th:text="${partner.address}">North Campus</td>
+                                </tr>
+                                <tr th:if="${#lists.isEmpty(partners)}">
+                                    <td colspan="5" class="text-center py-4 text-secondary">No partners registered yet.</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

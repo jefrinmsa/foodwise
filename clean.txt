@@ -1,0 +1,350 @@
+﻿.\apache-maven-3.9.6\bin\
+mvn.cmd : WARNING: A 
+restricted method in 
+java.lang.System has 
+been called
+At line:1 char:1
++ .\apache-maven-3.9.6\bi
+n\mvn.cmd clean compile 
+> compile_error.txt 2> 
+...
++ ~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo       
+       : NotSpecified: 
+(WAR    NING: A 
+rest...has bee    n 
+called:String) [], R    
+emoteException
+    + 
+FullyQualifiedErrorI    
+d : NativeCommandError
+ 
+WARNING: 
+java.lang.System::load 
+has been called by org.fu
+sesource.jansi.internal.J
+ansiLoader in an unnamed 
+module (file:/C:/Users/HP
+/ooseproject2/apache-mave
+n-3.9.6/lib/jansi-2.4.0.j
+ar)
+WARNING: Use --enable-nat
+ive-access=ALL-UNNAMED 
+to avoid a warning for 
+callers in this module
+WARNING: Restricted 
+methods will be blocked 
+in a future release 
+unless native access is 
+enabled
+
+WARNING: A terminally 
+deprecated method in 
+sun.misc.Unsafe has been 
+called
+WARNING: sun.misc.Unsafe:
+:objectFieldOffset has 
+been called by com.google
+.common.util.concurrent.A
+bstractFuture$UnsafeAtomi
+cHelper (file:/C:/Users/H
+P/ooseproject2/apache-mav
+en-3.9.6/lib/guava-32.0.1
+-jre.jar)
+WARNING: Please consider 
+reporting this to the 
+maintainers of class com.
+google.common.util.concur
+rent.AbstractFuture$Unsaf
+eAtomicHelper
+WARNING: sun.misc.Unsafe:
+:objectFieldOffset will 
+be removed in a future 
+release
+[INFO] Scanning for projects...
+[INFO] 
+[INFO] ------------------------< com.hostel:foodwaste >------------------------
+[INFO] Building foodwaste 0.0.1-SNAPSHOT
+[INFO]   from pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+Downloading from central: https://repo.maven.apache.org/maven2/org/apache/maven/plugins/maven-clean-plugin/3.3.2/maven-clean-plugin-3.3.2.pom
+Progress (1): 798 B
+Progress (1): 1.7 kB
+Progress (1): 4.4 kB
+Progress (1): 5.3 kB
+                    
+Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/maven/plugins/maven-clean-plugin/3.3.2/maven-clean-plugin-3.3.2.pom (5.3 kB at 6.2 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/apache/maven/plugins/maven-plugins/40/maven-plugins-40.pom
+Progress (1): 773 B
+Progress (1): 1.8 kB
+Progress (1): 4.2 kB
+Progress (1): 6.6 kB
+Progress (1): 8.1 kB
+                    
+Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/maven/plugins/maven-plugins/40/maven-plugins-40.pom (8.1 kB at 52 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/apache/maven/maven-parent/40/maven-parent-40.pom
+Progress (1): 727 B
+Progress (1): 1.6 kB
+Progress (1): 4.2 kB
+Progress (1): 8.7 kB
+Progress (1): 12 kB 
+Progress (1): 16 kB
+Progress (1): 21 kB
+Progress (1): 24 kB
+Progress (1): 27 kB
+Progress (1): 28 kB
+Progress (1): 30 kB
+Progress (1): 33 kB
+Progress (1): 36 kB
+Progress (1): 39 kB
+Progress (1): 41 kB
+Progress (1): 45 kB
+Progress (1): 49 kB
+                   
+Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/maven/maven-parent/40/maven-parent-40.pom (49 kB at 124 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/apache/maven/plugins/maven-clean-plugin/3.3.2/maven-clean-plugin-3.3.2.jar
+Progress (1): 0.9/36 kB
+Progress (1): 2.3/36 kB
+Progress (1): 3.6/36 kB
+Progress (1): 5.0/36 kB
+Progress (1): 6.4/36 kB
+Progress (1): 7.7/36 kB
+Progress (1): 9.1/36 kB
+Progress (1): 10/36 kB 
+Progress (1): 12/36 kB
+Progress (1): 13/36 kB
+Progress (1): 15/36 kB
+Progress (1): 16/36 kB
+Progress (1): 17/36 kB
+Progress (1): 19/36 kB
+Progress (1): 20/36 kB
+Progress (1): 21/36 kB
+Progress (1): 23/36 kB
+Progress (1): 24/36 kB
+Progress (1): 26/36 kB
+Progress (1): 27/36 kB
+Progress (1): 28/36 kB
+Progress (1): 30/36 kB
+Progress (1): 31/36 kB
+Progress (1): 32/36 kB
+Progress (1): 34/36 kB
+Progress (1): 35/36 kB
+Progress (1): 36 kB   
+                   
+Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/maven/plugins/maven-clean-plugin/3.3.2/maven-clean-plugin-3.3.2.jar (36 kB at 193 kB/s)
+[INFO] 
+[INFO] --- clean:3.3.2:clean (default-clean) @ foodwaste ---
+Downloading from central: https://repo.maven.apache.org/maven2/org/codehaus/plexus/plexus-utils/4.0.0/plexus-utils-4.0.0.pom
+Progress (1): 724 B
+Progress (1): 1.8 kB
+Progress (1): 3.9 kB
+Progress (1): 8.3 kB
+Progress (1): 8.7 kB
+                    
+Downloaded from central: https://repo.maven.apache.org/maven2/org/codehaus/plexus/plexus-utils/4.0.0/plexus-utils-4.0.0.pom (8.7 kB at 48 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/codehaus/plexus/plexus/13/plexus-13.pom
+Progress (1): 693 B
+Progress (1): 2.5 kB
+Progress (1): 6.4 kB
+Progress (1): 8.9 kB
+Progress (1): 11 kB 
+Progress (1): 14 kB
+Progress (1): 18 kB
+Progress (1): 19 kB
+Progress (1): 23 kB
+Progress (1): 27 kB
+Progress (1): 27 kB
+                   
+Downloaded from central: https://repo.maven.apache.org/maven2/org/codehaus/plexus/plexus/13/plexus-13.pom (27 kB at 141 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/codehaus/plexus/plexus-utils/4.0.0/plexus-utils-4.0.0.jar
+Progress (1): 3.8/192 kB
+Progress (1): 8.0/192 kB
+Progress (1): 12/192 kB 
+Progress (1): 12/192 kB
+Progress (1): 17/192 kB
+Progress (1): 21/192 kB
+Progress (1): 25/192 kB
+Progress (1): 29/192 kB
+Progress (1): 33/192 kB
+Progress (1): 38/192 kB
+Progress (1): 42/192 kB
+Progress (1): 46/192 kB
+Progress (1): 50/192 kB
+Progress (1): 55/192 kB
+Progress (1): 59/192 kB
+Progress (1): 63/192 kB
+Progress (1): 67/192 kB
+Progress (1): 71/192 kB
+Progress (1): 76/192 kB
+Progress (1): 80/192 kB
+Progress (1): 84/192 kB
+Progress (1): 88/192 kB
+Progress (1): 93/192 kB
+Progress (1): 97/192 kB
+Progress (1): 101/192 kB
+Progress (1): 105/192 kB
+Progress (1): 110/192 kB
+Progress (1): 114/192 kB
+Progress (1): 118/192 kB
+Progress (1): 122/192 kB
+Progress (1): 126/192 kB
+Progress (1): 131/192 kB
+Progress (1): 135/192 kB
+Progress (1): 139/192 kB
+Progress (1): 143/192 kB
+Progress (1): 143/192 kB
+Progress (1): 160/192 kB
+Progress (1): 176/192 kB
+Progress (1): 192 kB    
+                    
+Downloaded from central: https://repo.maven.apache.org/maven2/org/codehaus/plexus/plexus-utils/4.0.0/plexus-utils-4.0.0.jar (192 kB at 317 kB/s)
+[INFO] Deleting C:\Users\HP\ooseproject2\target
+[INFO] 
+[INFO] --- resources:3.3.1:resources (default-resources) @ foodwaste ---
+[INFO] Copying 1 resource from src\main\resources to target\classes
+[INFO] Copying 9 resources from src\main\resources to target\classes
+[INFO] 
+[INFO] --- compiler:3.11.0:compile (default-compile) @ foodwaste ---
+[INFO] Changes detected - recompiling the module! :source
+[INFO] Compiling 33 source files with javac [debug release 17] to target\classes
+[INFO] -------------------------------------------------------------
+[ERROR] COMPILATION ERROR : 
+[INFO] -------------------------------------------------------------
+[ERROR] /C:/Users/HP/ooseproject2/src/main/java/com/hostel/foodwaste/controller/KitchenController.java:[37,87] cannot find symbol
+  symbol:   method getId()
+  location: variable fallbackHostel of type com.hostel.foodwaste.model.Hostel
+[ERROR] /C:/Users/HP/ooseproject2/src/main/java/com/hostel/foodwaste/controller/KitchenController.java:[42,16] cannot find symbol
+  symbol:   method setDay_of_week(int)
+  location: variable req of type com.hostel.foodwaste.dto.PredictionRequestDTO
+[ERROR] /C:/Users/HP/ooseproject2/src/main/java/com/hostel/foodwaste/controller/KitchenController.java:[43,16] cannot find symbol
+  symbol:   method setIs_holiday(boolean)
+  location: variable req of type com.hostel.foodwaste.dto.PredictionRequestDTO
+[ERROR] /C:/Users/HP/ooseproject2/src/main/java/com/hostel/foodwaste/controller/KitchenController.java:[44,16] cannot find symbol
+  symbol:   method setIs_exam_day(boolean)
+  location: variable req of type com.hostel.foodwaste.dto.PredictionRequestDTO
+[ERROR] /C:/Users/HP/ooseproject2/src/main/java/com/hostel/foodwaste/controller/KitchenController.java:[45,16] cannot find symbol
+  symbol:   method setMenu_type(java.lang.String)
+  location: variable req of type com.hostel.foodwaste.dto.PredictionRequestDTO
+[ERROR] /C:/Users/HP/ooseproject2/src/main/java/com/hostel/foodwaste/controller/KitchenController.java:[46,16] cannot find symbol
+  symbol:   method setHistorical_avg_attendance(int)
+  location: variable req of type com.hostel.foodwaste.dto.PredictionRequestDTO
+[ERROR] /C:/Users/HP/ooseproject2/src/main/java/com/hostel/foodwaste/controller/KitchenController.java:[47,16] cannot find symbol
+  symbol:   method setPrevious_waste_percentage(double)
+  location: variable req of type com.hostel.foodwaste.dto.PredictionRequestDTO
+[ERROR] /C:/Users/HP/ooseproject2/src/main/java/com/hostel/foodwaste/controller/KitchenController.java:[64,17] cannot find symbol
+  symbol:   method setDate(java.time.LocalDate)
+  location: variable wasteLog of type com.hostel.foodwaste.model.WasteLog
+[ERROR] /C:/Users/HP/ooseproject2/src/main/java/com/hostel/foodwaste/service/PredictionService.java:[36,56] cannot find symbol
+  symbol:   method getPredicted_meals()
+  location: class com.hostel.foodwaste.dto.PredictionResponseDTO
+[ERROR] /C:/Users/HP/ooseproject2/src/main/java/com/hostel/foodwaste/service/PredictionService.java:[38,44] cannot find symbol
+  symbol:   method getHistorical_avg_attendance()
+  location: variable requestDTO of type com.hostel.foodwaste.dto.PredictionRequestDTO
+[ERROR] /C:/Users/HP/ooseproject2/src/main/java/com/hostel/foodwaste/service/PredictionService.java:[46,23] cannot find symbol
+  symbol:   method setHostel(com.hostel.foodwaste.model.Hostel)
+  location: variable prediction of type com.hostel.foodwaste.model.FoodPrediction
+[ERROR] /C:/Users/HP/ooseproject2/src/main/java/com/hostel/foodwaste/service/PredictionService.java:[47,23] cannot find symbol
+  symbol:   method setDate(java.time.LocalDate)
+  location: variable prediction of type com.hostel.foodwaste.model.FoodPrediction
+[ERROR] /C:/Users/HP/ooseproject2/src/main/java/com/hostel/foodwaste/service/PredictionService.java:[48,23] cannot find symbol
+  symbol:   method setMealSlot(java.lang.String)
+  location: variable prediction of type com.hostel.foodwaste.model.FoodPrediction
+[ERROR] /C:/Users/HP/ooseproject2/src/main/java/com/hostel/foodwaste/service/PredictionService.java:[49,23] cannot find symbol
+  symbol:   method setPredictedCount(java.lang.Integer)
+  location: variable prediction of type com.hostel.foodwaste.model.FoodPrediction
+[ERROR] /C:/Users/HP/ooseproject2/src/main/java/com/hostel/foodwaste/service/PredictionService.java:[50,23] cannot find symbol
+  symbol:   method setBufferCount(java.lang.Integer)
+  location: variable prediction of type com.hostel.foodwaste.model.FoodPrediction
+[ERROR] /C:/Users/HP/ooseproject2/src/main/java/com/hostel/foodwaste/controller/AdminController.java:[29,14] cannot find symbol
+  symbol:   method appendAttribute(java.lang.String,com.hostel.foodwaste.model.AttendanceLog)
+  location: variable model of type org.springframework.ui.Model
+[ERROR] /C:/Users/HP/ooseproject2/src/main/java/com/hostel/foodwaste/controller/AdminController.java:[35,19] cannot find symbol
+  symbol:   method setDate(java.time.LocalDate)
+  location: variable attendance of type com.hostel.foodwaste.model.AttendanceLog
+[ERROR] /C:/Users/HP/ooseproject2/src/main/java/com/hostel/foodwaste/config/CustomUserDetails.java:[23,79] cannot find symbol
+  symbol:   method getRole()
+  location: variable user of type com.hostel.foodwaste.model.User
+[ERROR] /C:/Users/HP/ooseproject2/src/main/java/com/hostel/foodwaste/config/CustomUserDetails.java:[28,20] cannot find symbol
+  symbol:   method getPassword()
+  location: variable user of type com.hostel.foodwaste.model.User
+[ERROR] /C:/Users/HP/ooseproject2/src/main/java/com/hostel/foodwaste/config/CustomUserDetails.java:[33,20] cannot find symbol
+  symbol:   method getEmail()
+  location: variable user of type com.hostel.foodwaste.model.User
+[INFO] 20 errors 
+[INFO] -------------------------------------------------------------
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD FAILURE
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  5.280 s
+[INFO] Finished at: 2026-04-08T22:17:21+05:30
+[INFO] ------------------------------------------------------------------------
+[ERROR] Failed to execute goal org.apache.maven.plugins:maven-compiler-plugin:3.11.0:compile (default-compile) on project foodwaste: Compilation failure: Compilation failure: 
+[ERROR] /C:/Users/HP/ooseproject2/src/main/java/com/hostel/foodwaste/controller/KitchenController.java:[37,87] cannot find symbol
+[ERROR]   symbol:   method getId()
+[ERROR]   location: variable fallbackHostel of type com.hostel.foodwaste.model.Hostel
+[ERROR] /C:/Users/HP/ooseproject2/src/main/java/com/hostel/foodwaste/controller/KitchenController.java:[42,16] cannot find symbol
+[ERROR]   symbol:   method setDay_of_week(int)
+[ERROR]   location: variable req of type com.hostel.foodwaste.dto.PredictionRequestDTO
+[ERROR] /C:/Users/HP/ooseproject2/src/main/java/com/hostel/foodwaste/controller/KitchenController.java:[43,16] cannot find symbol
+[ERROR]   symbol:   method setIs_holiday(boolean)
+[ERROR]   location: variable req of type com.hostel.foodwaste.dto.PredictionRequestDTO
+[ERROR] /C:/Users/HP/ooseproject2/src/main/java/com/hostel/foodwaste/controller/KitchenController.java:[44,16] cannot find symbol
+[ERROR]   symbol:   method setIs_exam_day(boolean)
+[ERROR]   location: variable req of type com.hostel.foodwaste.dto.PredictionRequestDTO
+[ERROR] /C:/Users/HP/ooseproject2/src/main/java/com/hostel/foodwaste/controller/KitchenController.java:[45,16] cannot find symbol
+[ERROR]   symbol:   method setMenu_type(java.lang.String)
+[ERROR]   location: variable req of type com.hostel.foodwaste.dto.PredictionRequestDTO
+[ERROR] /C:/Users/HP/ooseproject2/src/main/java/com/hostel/foodwaste/controller/KitchenController.java:[46,16] cannot find symbol
+[ERROR]   symbol:   method setHistorical_avg_attendance(int)
+[ERROR]   location: variable req of type com.hostel.foodwaste.dto.PredictionRequestDTO
+[ERROR] /C:/Users/HP/ooseproject2/src/main/java/com/hostel/foodwaste/controller/KitchenController.java:[47,16] cannot find symbol
+[ERROR]   symbol:   method setPrevious_waste_percentage(double)
+[ERROR]   location: variable req of type com.hostel.foodwaste.dto.PredictionRequestDTO
+[ERROR] /C:/Users/HP/ooseproject2/src/main/java/com/hostel/foodwaste/controller/KitchenController.java:[64,17] cannot find symbol
+[ERROR]   symbol:   method setDate(java.time.LocalDate)
+[ERROR]   location: variable wasteLog of type com.hostel.foodwaste.model.WasteLog
+[ERROR] /C:/Users/HP/ooseproject2/src/main/java/com/hostel/foodwaste/service/PredictionService.java:[36,56] cannot find symbol
+[ERROR]   symbol:   method getPredicted_meals()
+[ERROR]   location: class com.hostel.foodwaste.dto.PredictionResponseDTO
+[ERROR] /C:/Users/HP/ooseproject2/src/main/java/com/hostel/foodwaste/service/PredictionService.java:[38,44] cannot find symbol
+[ERROR]   symbol:   method getHistorical_avg_attendance()
+[ERROR]   location: variable requestDTO of type com.hostel.foodwaste.dto.PredictionRequestDTO
+[ERROR] /C:/Users/HP/ooseproject2/src/main/java/com/hostel/foodwaste/service/PredictionService.java:[46,23] cannot find symbol
+[ERROR]   symbol:   method setHostel(com.hostel.foodwaste.model.Hostel)
+[ERROR]   location: variable prediction of type com.hostel.foodwaste.model.FoodPrediction
+[ERROR] /C:/Users/HP/ooseproject2/src/main/java/com/hostel/foodwaste/service/PredictionService.java:[47,23] cannot find symbol
+[ERROR]   symbol:   method setDate(java.time.LocalDate)
+[ERROR]   location: variable prediction of type com.hostel.foodwaste.model.FoodPrediction
+[ERROR] /C:/Users/HP/ooseproject2/src/main/java/com/hostel/foodwaste/service/PredictionService.java:[48,23] cannot find symbol
+[ERROR]   symbol:   method setMealSlot(java.lang.String)
+[ERROR]   location: variable prediction of type com.hostel.foodwaste.model.FoodPrediction
+[ERROR] /C:/Users/HP/ooseproject2/src/main/java/com/hostel/foodwaste/service/PredictionService.java:[49,23] cannot find symbol
+[ERROR]   symbol:   method setPredictedCount(java.lang.Integer)
+[ERROR]   location: variable prediction of type com.hostel.foodwaste.model.FoodPrediction
+[ERROR] /C:/Users/HP/ooseproject2/src/main/java/com/hostel/foodwaste/service/PredictionService.java:[50,23] cannot find symbol
+[ERROR]   symbol:   method setBufferCount(java.lang.Integer)
+[ERROR]   location: variable prediction of type com.hostel.foodwaste.model.FoodPrediction
+[ERROR] /C:/Users/HP/ooseproject2/src/main/java/com/hostel/foodwaste/controller/AdminController.java:[29,14] cannot find symbol
+[ERROR]   symbol:   method appendAttribute(java.lang.String,com.hostel.foodwaste.model.AttendanceLog)
+[ERROR]   location: variable model of type org.springframework.ui.Model
+[ERROR] /C:/Users/HP/ooseproject2/src/main/java/com/hostel/foodwaste/controller/AdminController.java:[35,19] cannot find symbol
+[ERROR]   symbol:   method setDate(java.time.LocalDate)
+[ERROR]   location: variable attendance of type com.hostel.foodwaste.model.AttendanceLog
+[ERROR] /C:/Users/HP/ooseproject2/src/main/java/com/hostel/foodwaste/config/CustomUserDetails.java:[23,79] cannot find symbol
+[ERROR]   symbol:   method getRole()
+[ERROR]   location: variable user of type com.hostel.foodwaste.model.User
+[ERROR] /C:/Users/HP/ooseproject2/src/main/java/com/hostel/foodwaste/config/CustomUserDetails.java:[28,20] cannot find symbol
+[ERROR]   symbol:   method getPassword()
+[ERROR]   location: variable user of type com.hostel.foodwaste.model.User
+[ERROR] /C:/Users/HP/ooseproject2/src/main/java/com/hostel/foodwaste/config/CustomUserDetails.java:[33,20] cannot find symbol
+[ERROR]   symbol:   method getEmail()
+[ERROR]   location: variable user of type com.hostel.foodwaste.model.User
+[ERROR] -> [Help 1]
+[ERROR] 
+[ERROR] To see the full stack trace of the errors, re-run Maven with the -e switch.
+[ERROR] Re-run Maven using the -X switch to enable full debug logging.
+[ERROR] 
+[ERROR] For more information about the errors and possible solutions, please read the following articles:
+[ERROR] [Help 1] http://cwiki.apache.org/confluence/display/MAVEN/MojoFailureException

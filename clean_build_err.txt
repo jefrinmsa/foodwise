@@ -1,0 +1,88 @@
+﻿.\apache-maven-3.9.6\bin\
+mvn.cmd : WARNING: A 
+restricted method in 
+java.lang.System has 
+been called
+At line:1 char:1
++ .\apache-maven-3.9.6\bi
+n\mvn.cmd clean compile 
+> build_err.txt 2>&1;  
+...
++ ~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo       
+       : NotSpecified: 
+(WAR    NING: A 
+rest...has bee    n 
+called:String) [], R    
+emoteException
+    + 
+FullyQualifiedErrorI    
+d : NativeCommandError
+ 
+WARNING: 
+java.lang.System::load 
+has been called by org.fu
+sesource.jansi.internal.J
+ansiLoader in an unnamed 
+module (file:/C:/Users/HP
+/ooseproject2/apache-mave
+n-3.9.6/lib/jansi-2.4.0.j
+ar)
+WARNING: Use --enable-nat
+ive-access=ALL-UNNAMED 
+to avoid a warning for 
+callers in this module
+WARNING: Restricted 
+methods will be blocked 
+in a future release 
+unless native access is 
+enabled
+
+WARNING: A terminally 
+deprecated method in 
+sun.misc.Unsafe has been 
+called
+WARNING: sun.misc.Unsafe:
+:objectFieldOffset has 
+been called by com.google
+.common.util.concurrent.A
+bstractFuture$UnsafeAtomi
+cHelper (file:/C:/Users/H
+P/ooseproject2/apache-mav
+en-3.9.6/lib/guava-32.0.1
+-jre.jar)
+WARNING: Please consider 
+reporting this to the 
+maintainers of class com.
+google.common.util.concur
+rent.AbstractFuture$Unsaf
+eAtomicHelper
+WARNING: sun.misc.Unsafe:
+:objectFieldOffset will 
+be removed in a future 
+release
+[INFO] Scanning for projects...
+[INFO] 
+[INFO] ------------------------< com.hostel:foodwaste >------------------------
+[INFO] Building foodwaste 0.0.1-SNAPSHOT
+[INFO]   from pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- clean:3.3.2:clean (default-clean) @ foodwaste ---
+[INFO] Deleting C:\Users\HP\ooseproject2\target
+[INFO] 
+[INFO] --- resources:3.3.1:resources (default-resources) @ foodwaste ---
+[INFO] Copying 1 resource from src\main\resources to target\classes
+[INFO] Copying 9 resources from src\main\resources to target\classes
+[INFO] 
+[INFO] --- compiler:3.11.0:compile (default-compile) @ foodwaste ---
+[INFO] Changes detected - recompiling the module! :source
+[INFO] Compiling 33 source files with javac [debug release 17] to target\classes
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD SUCCESS
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  2.370 s
+[INFO] Finished at: 2026-04-09T09:00:28+05:30
+[INFO] ------------------------------------------------------------------------
